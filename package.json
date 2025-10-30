@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "server": "nodemon server.js"
+    "server": "nodemon server.js",
+    "test": "echo \"No tests configured yet\" && exit 0"
   },
   "author": "",
   "license": "ISC",
